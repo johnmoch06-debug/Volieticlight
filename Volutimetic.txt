@@ -1,0 +1,58 @@
+-- Decompiler will be improved VERY SOON!
+-- Decompiled with Konstant V2.1, a fast Luau decompiler made in Luau by plusgiant5 (https://discord.gg/brNTY8nX8t)
+-- Decompiled on 2025-10-28 19:50:39
+-- Luau version 6, Types version 3
+-- Time taken: 0.001791 seconds
+
+-- KONSTANTWARNING: Variable analysis failed. Output will have some incorrect variable assignments
+local CurrentCamera = game.Workspace.CurrentCamera
+local Beam = Instance.new("Beam")
+local Attachment = Instance.new("Attachment")
+local Attachment_2 = Instance.new("Attachment")
+Beam.Transparency = NumberSequence.new(0.993)
+Beam.LightInfluence = 9
+Beam.LightEmission = 9
+Beam.Width0 = 50
+Beam.Width1 = 50
+Beam.Segments = 1
+local cframe_3 = CFrame.Angles(20, 0, 20)
+for i = 1, 50, 2 do
+	local clone_9 = Beam:Clone()
+	local clone_4 = Attachment:Clone()
+	local clone_6 = Attachment_2:Clone()
+	clone_4.CFrame = CFrame.new(i - 25, 25, 0) * cframe_3
+	clone_4.Parent = CurrentCamera
+	clone_6.CFrame = CFrame.new(i - 25, -25, 0) * cframe_3
+	clone_6.Parent = CurrentCamera
+	clone_9.Attachment0 = clone_4
+	clone_9.Attachment1 = clone_6
+	clone_9.Parent = CurrentCamera
+end
+local cframe_2 = CFrame.Angles(20, 0, 20)
+for i_2 = 1, 50, 2 do
+	local clone = Beam:Clone()
+	local clone_8 = Attachment:Clone()
+	local clone_5 = Attachment_2:Clone()
+	clone_8.CFrame = CFrame.new(0, 25, i_2 - 25) * cframe_2
+	clone_8.Parent = CurrentCamera
+	clone_5.CFrame = CFrame.new(0, -25, i_2 - 25) * cframe_2
+	clone_5.Parent = CurrentCamera
+	clone.Attachment0 = clone_8
+	clone.Attachment1 = clone_5
+	clone.Parent = CurrentCamera
+	local _
+end
+local cframe = CFrame.Angles(0, 0, 0)
+for i_3 = 1, 50, 2 do
+	local clone_7 = Beam:Clone()
+	local clone_3 = Attachment:Clone()
+	local clone_2 = Attachment_2:Clone()
+	clone_3.CFrame = CFrame.new(0, i_3 - 25, 25) * cframe
+	clone_3.Parent = CurrentCamera
+	clone_2.CFrame = CFrame.new(0, i_3 - 25, -25) * cframe
+	clone_2.Parent = CurrentCamera
+	clone_7.Attachment0 = clone_3
+	clone_7.Attachment1 = clone_2
+	clone_7.Parent = CurrentCamera
+	local _
+end
